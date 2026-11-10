@@ -36,6 +36,9 @@ class OpenAI_Model:
         # Amazon Bedrock (Converse API) for models named "bedrock/<model-or-inference-profile-id>"
         self.bedrock_clients = {}
         self._warned_prices = set()
+        import threading
+        self._route_lock = threading.Lock()
+        self._route_counter = {}
 
     @staticmethod
     def _parse_bedrock(model):
@@ -53,8 +56,15 @@ class OpenAI_Model:
             from botocore.config import Config
             self.bedrock_clients[region] = boto3.Session(profile_name=os.environ.get("BEDROCK_PROFILE")).client(
                 "bedrock-runtime", region_name=region,
-                config=Config(read_timeout=180, connect_timeout=20, retries={"max_attempts": 6, "mode": "adaptive"}, max_pool_connections=32))
+                config=Config(read_timeout=180, connect_timeout=20, retries={"max_attempts": 2, "mode": "standard"}, max_pool_connections=32))
         return self.bedrock_clients[region]
+
+    def _next_route(self, model_id, n):
+        # round-robin start route per model (thread-safe)
+        with self._route_lock:
+            i = self._route_counter.get(model_id, 0)
+            self._route_counter[model_id] = i + 1
+        return i % n
 
     def is_local(self, model):
         return model in self.local_models
@@ -192,18 +202,36 @@ class OpenAI_Model:
         if system:
             kwargs["system"] = system
 
-        N = 0
+        # Extra routes to the SAME weights (other regions / inference profiles), each with its own quota.
+        # BEDROCK_EXTRA_ROUTES="<model_id>=<region>/<id>|<region>/<id>;<model_id2>=..." ; the logged model name is unchanged.
+        routes = [(region, model_id)]
+        for spec in os.environ.get("BEDROCK_EXTRA_ROUTES", "").split(";"):
+            if "=" in spec and spec.split("=", 1)[0].strip() == model_id:
+                routes += [tuple(r.strip().split("/", 1)) for r in spec.split("=", 1)[1].split("|") if "/" in r]
+        start = self._next_route(model_id, len(routes))
+
+        N, throttled, k = 0, 0, 0
         while True:
+            reg, mid = routes[(start + k) % len(routes)]
             try:
-                response = self._bedrock(region).converse(**kwargs)
+                response = self._bedrock(reg).converse(**{**kwargs, "modelId": mid})
                 text = "".join(b["text"] for b in response["output"]["message"]["content"] if "text" in b)
                 if is_json:
                     text = self._extract_json_text(text)
                     json.loads(text) # validate; retry on malformed JSON
                 break
             except Exception as e:
+                k += 1
+                if "Throttling" in type(e).__name__ or "Throttling" in str(e) or "Too many requests" in str(e):
+                    # try the next route right away; back off only after every route was throttled
+                    throttled += 1
+                    if throttled >= 12 * len(routes):
+                        raise Exception(f"Failed to get response from {model}: throttled on all routes: {e}") from e
+                    if throttled % len(routes) == 0:
+                        time.sleep(min(60, 5 * 2 ** (throttled // len(routes) - 1)))
+                    continue
                 N += 1
-                print(f"[model_openai] Error calling {model} (attempt {N}/{max_retries}): {type(e).__name__}: {e}")
+                print(f"[model_openai] Error calling {model} via {reg}/{mid} (attempt {N}/{max_retries}): {type(e).__name__}: {e}")
                 if N >= max_retries:
                     raise Exception(f"Failed to get response from {model}: {type(e).__name__}: {e}") from e
                 time.sleep(4)

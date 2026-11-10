@@ -21,7 +21,7 @@ def get_log_files(conv_type, task_name, assistant_model, force_create=False, log
     if not os.path.exists(os.path.dirname(base_log_file)):
         if not force_create:
             return []
-        os.makedirs(os.path.dirname(base_log_file))
+        os.makedirs(os.path.dirname(base_log_file), exist_ok=True)
 
     # Get all matching log files including split files
     log_dir = os.path.dirname(base_log_file)
@@ -65,7 +65,7 @@ def log_conversation(conv_type, task_name, task_id, dataset_fn, assistant_model,
 
     # if the folders don't exist, create them
     if not os.path.exists(os.path.dirname(log_file)):
-        os.makedirs(os.path.dirname(log_file))
+        os.makedirs(os.path.dirname(log_file), exist_ok=True)
 
     git_version = git.Repo(search_parent_directories=True).head.object.hexsha
 
