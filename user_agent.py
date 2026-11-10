@@ -43,4 +43,16 @@ class UserAgent:
             response_obj = generate_json([{"role": "user", "content": user_agent_prompt_populated}], model=self.model, timeout=100, return_metadata=True, temperature=temperature)
             response = response_obj["message"]
 
-            return response["response"], response["shard_id"], response_obj["total_usd"]
+            # Guard against weak user models (e.g. Llama-3.1-8B) that re-reveal already-revealed shards or
+            # return invalid ids: fall back to revealing the next unrevealed shard verbatim (in dataset order).
+            shard_id = response.get("shard_id") if isinstance(response, dict) else None
+            try:
+                shard_id = int(shard_id)
+            except (TypeError, ValueError):
+                shard_id = None
+            if shard_id not in shard_ids_not_revealed or not isinstance(response.get("response"), str) or not response["response"].strip():
+                next_shard = shard_texts_not_revealed[0]
+                print(f"[user_agent] invalid shard choice {response.get('shard_id') if isinstance(response, dict) else response!r} (unrevealed: {shard_ids_not_revealed}); revealing shard {next_shard['shard_id']} verbatim")
+                return next_shard["shard"], next_shard["shard_id"], response_obj["total_usd"]
+
+            return response["response"], shard_id, response_obj["total_usd"]

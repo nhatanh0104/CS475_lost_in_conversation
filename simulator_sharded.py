@@ -41,7 +41,12 @@ class ConversationSimulatorSharded:
 
         shards = self.sample["shards"]
 
+        max_user_turns = len(shards) + 3 # safety cap: the user agent always reveals a new shard, so this should never trigger
         while not is_completed:
+            if sum(1 for msg in self.trace if msg["role"] == "user") >= max_user_turns:
+                self.trace.append({"role": "log", "content": {"type": "max-turns-reached", "max_user_turns": max_user_turns}, "timestamp": date_str()})
+                print_colored(f"[log] max user turns reached ({max_user_turns}); stopping", "blue")
+                break
             revealed_shard_ids = set([msg["content"]["shard_id"] for msg in self.trace if msg["role"] == "log" and msg["content"]["type"] == "shard_revealed"])
             all_shards_revealed = len(revealed_shard_ids) == len(shards)
             if all_shards_revealed:
