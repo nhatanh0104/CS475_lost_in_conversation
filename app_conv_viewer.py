@@ -4,7 +4,23 @@ import streamlit as st
 from collections import defaultdict
 from datetime import datetime
 
-from tasks import get_task
+
+
+@st.cache_data
+def load_samples():
+    # Samples live in the combined instruction files; the per-task files the
+    # tasks' get_dataset_file() point to do not exist in this repo.
+    samples = {}
+    for fn in ["data/sharded_instructions_600.json", "data/sharded_translation.json"]:
+        if os.path.exists(fn):
+            with open(fn) as f:
+                for s in json.load(f):
+                    samples[s["task_id"]] = s
+    return samples
+
+
+def get_sample(task_id):
+    return load_samples().get(task_id, {})
 
 
 def load_conversations(file_path):
@@ -86,14 +102,17 @@ def display_chat(conversation, sample):
             elif log_type == "system-verification":
                 st.chat_message('system').write(f"Response classified as: {content['response']['response_type']}")
 
-    if "Answer" in sample:
-        st.chat_message('system').write(f"Reference Answer: {sample['Answer']}")
+    ref = sample.get("Answer", sample.get("answer"))
+    if ref is not None:
+        st.chat_message('system').write(f"Reference Answer: {ref}")
 
 
 def main():
     st.set_page_config(page_title="Conversation Viewer", layout="wide")
 
-    LOG_PATH = "logs"
+    log_folders = sorted(d for d in os.listdir(".") if d.startswith("logs") and os.path.isdir(d))
+    LOG_PATH = st.sidebar.selectbox("Log folder", options=log_folders,
+                                    index=log_folders.index("logs_baseline") if "logs_baseline" in log_folders else 0)
     st.sidebar.write("="*20)
     st.sidebar.write(f"Showing conversations from **{LOG_PATH}/**")
     st.sidebar.write("="*20)
@@ -109,8 +128,6 @@ def main():
         )
 
 
-        task = get_task(selected_task)
-        dataset_fn = task.get_dataset_file().split("/")[-1]
 
         # Get available tasks for selected type
         available_conv_types = [d for d in os.listdir(f'{LOG_PATH}/{selected_task}')
@@ -127,9 +144,7 @@ def main():
         conversations = []
         for file in log_files:
             file_path = os.path.join(log_path, file)
-            for conversation in load_conversations(file_path):
-                if conversation["dataset_fn"] == dataset_fn:
-                    conversations.append(conversation)
+            conversations.extend(load_conversations(file_path))
 
         # Group conversations by assistant model
         grouped_conversations = group_conversations_by_model(conversations)
@@ -179,7 +194,7 @@ def main():
 
         selected_conversation = [conv for conv in model_conversations if conv["conv_id"] == selected_conv_id][0]
 
-        sample = task.get_sample(selected_conversation["task_id"])
+        sample = get_sample(selected_conversation["task_id"])
 
         display_chat(selected_conversation, sample)
 
