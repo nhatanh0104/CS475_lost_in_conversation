@@ -1,3 +1,4 @@
+import os
 import json
 import random
 
@@ -38,6 +39,11 @@ class ConversationSimulatorSharded:
         is_reasoning_model = ("o1" in self.assistant_model or "o3" in self.assistant_model or "deepseek-r1" in self.assistant_model)
         max_assistant_tokens = 10000 if is_reasoning_model else 1000
         is_completed, is_correct, score = False, False, None
+        # SHARDED_NO_EARLY_STOP=1: keep revealing shards after a correct answer and grade the final reply
+        # (whatever the checker labels it). Use a separate --log_folder for these runs.
+        no_early_stop = os.environ.get("SHARDED_NO_EARLY_STOP", "") == "1"
+        if no_early_stop:
+            self.trace.append({"role": "log", "content": {"type": "protocol", "no_early_stop": True}, "timestamp": date_str()})
 
         shards = self.sample["shards"]
 
@@ -105,7 +111,7 @@ class ConversationSimulatorSharded:
                 if verbose:
                     print_colored(f"[log] answer evaluation:\n```{extracted_answer}\n```\n({'correct' if is_correct else 'incorrect'}; score: {score})", "blue")
 
-                if is_correct:
+                if is_correct and not no_early_stop:
                     is_completed = True
                     self.trace.append({"role": "log", "content": {"type": "conversation-completed", "is_correct": is_correct}, "timestamp": date_str()})
                     if verbose:
@@ -113,6 +119,14 @@ class ConversationSimulatorSharded:
                 # For now, if the system last assistant response is incorrect;
             elif system_verification_response["response_type"] in ["clarification", "discussion"]:
                 continue # end of the turn
+        if no_early_stop and any(msg["role"] == "assistant" for msg in self.trace):
+            # final-turn scoring: extract and grade the last assistant reply regardless of its label
+            any_correct = any(m["content"].get("is_correct") for m in self.trace if m["role"] == "log" and m["content"].get("type") == "answer-evaluation")
+            extracted_answer = self.system_agent.extract_answer(self.trace)
+            evaluation_return = self.task.evaluator_function(extracted_answer, self.sample)
+            is_correct = bool(evaluation_return.get("is_correct", False) or evaluation_return.get("score", 0) == 1.0)
+            score = evaluation_return.get("score", 1.0 if is_correct else 0.0)
+            self.trace.append({"role": "log", "content": {"type": "final-answer-evaluation", "exact_answer": extracted_answer, "is_correct": is_correct, "score": score, "any_attempt_correct": bool(any_correct), "evaluation_return": evaluation_return}, "timestamp": date_str()})
         if save_log:
             conv_type = "sharded"
             if self.run_with_custom_temperature:
