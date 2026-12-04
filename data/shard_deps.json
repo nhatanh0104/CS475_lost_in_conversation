@@ -1,0 +1,3220 @@
+{
+ "sharded-HumanEval/105": {
+  "task": "code",
+  "deps": [
+   [
+    4,
+    3
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    3,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/106": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "background"
+  },
+  "dropped": [
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/109": {
+  "task": "code",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed",
+   "9": "needed",
+   "10": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/111": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/113": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    6,
+    7
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/118": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "background",
+   "9": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/120": {
+  "task": "code",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/122": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/123": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "background",
+   "9": "needed",
+   "10": "background"
+  },
+  "dropped": [
+   [
+    5,
+    6
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    3,
+    10
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/124": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed",
+   "9": "background"
+  },
+  "dropped": [
+   [
+    4,
+    7
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/128": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [
+   [
+    1,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/137": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/138": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/139": {
+  "task": "code",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/141": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed",
+   "9": "background",
+   "10": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/150": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/153": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed",
+   "9": "background"
+  },
+  "dropped": [
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/158": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/159": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/17": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/25": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/26": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/43": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/44": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/62": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/63": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/7": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/71": {
+  "task": "code",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/73": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/76": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/8": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/86": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/88": {
+  "task": "code",
+  "deps": [
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/93": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/97": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-HumanEval/99": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2727": {
+  "task": "code",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background",
+   "8": "background",
+   "9": "background",
+   "10": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2728": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2754": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2755": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "needed",
+   "8": "needed",
+   "9": "needed",
+   "10": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2756": {
+  "task": "code",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background",
+   "8": "needed",
+   "9": "needed",
+   "10": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2779": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "background",
+   "8": "background",
+   "9": "background",
+   "10": "background"
+  },
+  "dropped": [
+   [
+    3,
+    4
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2785": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2786": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2791": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    3,
+    5
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2792": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2800": {
+  "task": "code",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2802": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2811": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2812": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2816": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2817": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2819": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2825": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2828": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed",
+   "8": "background",
+   "9": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2831": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2837": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "background"
+  },
+  "dropped": [
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2844": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2845": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2847": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2850": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [
+   [
+    3,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2855": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed",
+   "9": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2856": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2857": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    2,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2866": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "background",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2867": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    2,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2868": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2869": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2872": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2873": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2876": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    4,
+    5
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2877": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "background",
+   "5": "needed",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2878": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2881": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background",
+   "7": "background",
+   "8": "needed",
+   "9": "needed",
+   "10": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2882": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2883": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2886": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "needed",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2887": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "background",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2888": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "background",
+   "8": "background"
+  },
+  "dropped": [
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2891": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "background",
+   "7": "background",
+   "8": "needed",
+   "9": "background"
+  },
+  "dropped": [
+   [
+    2,
+    8
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2892": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2893": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background",
+   "7": "background",
+   "8": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2916": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "background",
+   "8": "background",
+   "9": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2917": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2920": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2954": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "needed",
+   "8": "background",
+   "9": "background"
+  },
+  "dropped": [
+   [
+    3,
+    5
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2955": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2977": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "background",
+   "9": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2979": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background",
+   "7": "needed",
+   "8": "needed",
+   "9": "needed",
+   "10": "needed"
+  },
+  "dropped": [
+   [
+    3,
+    5
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/2998": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-livecodebench/3000": {
+  "task": "code",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "background",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1166": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [
+   [
+    5,
+    7
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/158": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1190": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/14": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/237": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/621": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/968": {
+  "task": "math",
+  "deps": [
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    5
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed",
+   "9": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/739": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [
+   [
+    3,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/477": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/740": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    3
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1027": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/346": {
+  "task": "math",
+  "deps": [
+   [
+    8,
+    2
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    8,
+    7
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background",
+   "8": "needed"
+  },
+  "dropped": [
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/369": {
+  "task": "math",
+  "deps": [
+   [
+    6,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/751": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    7,
+    6
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/941": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/122": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1124": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/976": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [
+   [
+    4,
+    6
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/965": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    3
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    8,
+    7
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/510": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [
+   [
+    3,
+    4
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/189": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1180": {
+  "task": "math",
+  "deps": [
+   [
+    7,
+    6
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/598": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/144": {
+  "task": "math",
+  "deps": [
+   [
+    6,
+    5
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed",
+   "9": "needed",
+   "10": "needed",
+   "11": "needed",
+   "12": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/378": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1068": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/44": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1240": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/359": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    2
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/961": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1260": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/420": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/698": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/234": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [
+   [
+    4,
+    5
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/416": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1197": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/465": {
+  "task": "math",
+  "deps": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    7,
+    5
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/107": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/214": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/871": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/932": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1247": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    6
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/784": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/646": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1011": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1287": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/201": {
+  "task": "math",
+  "deps": [
+   [
+    6,
+    5
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [
+   [
+    4,
+    5
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/953": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1019": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/288": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/913": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1047": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/856": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/562": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/942": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/642": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/283": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "background",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [
+   [
+    4,
+    5
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/901": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "background",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [
+   [
+    7,
+    8
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/829": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1207": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/417": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/576": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/315": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/427": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/534": {
+  "task": "math",
+  "deps": [
+   [
+    6,
+    5
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/584": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/799": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "background",
+   "5": "background"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/140": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1131": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1303": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1066": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/927": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/916": {
+  "task": "math",
+  "deps": [
+   [
+    7,
+    3
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    7,
+    6
+   ]
+  ],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed",
+   "8": "needed"
+  },
+  "dropped": [
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    8
+   ]
+  ],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/929": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/143": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed",
+   "7": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/1269": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed",
+   "6": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/825": {
+  "task": "math",
+  "deps": [
+   [
+    3,
+    2
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/2": {
+  "task": "math",
+  "deps": [
+   [
+    5,
+    4
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/855": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/651": {
+  "task": "math",
+  "deps": [
+   [
+    4,
+    3
+   ]
+  ],
+  "labels": {
+   "2": "background",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ },
+ "sharded-GSM8K/728": {
+  "task": "math",
+  "deps": [],
+  "labels": {
+   "2": "needed",
+   "3": "needed",
+   "4": "needed",
+   "5": "needed"
+  },
+  "dropped": [],
+  "judge": "bedrock/qwen.qwen3-235b-a22b-2507-v1:0",
+  "verified": true
+ }
+}
